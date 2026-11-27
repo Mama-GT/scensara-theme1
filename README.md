@@ -1,1 +1,0 @@
-# scensara-theme
